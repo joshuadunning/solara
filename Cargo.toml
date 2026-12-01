@@ -1,0 +1,10 @@
+[workspace]
+members = ["apps/desktop"]
+default-members = ["apps/desktop"]
+resolver = "3"
+
+[workspace.package]
+edition = "2024"
+
+[workspace.dependencies]
+gpui = { version = "=0.2.2", default-features = false, features = ["font-kit", "windows-manifest"] }

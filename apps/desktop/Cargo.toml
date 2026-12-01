@@ -1,0 +1,15 @@
+[package]
+name = "solara-desktop"
+version = "0.1.0"
+edition.workspace = true
+publish = false
+
+[[bin]]
+name = "solara"
+path = "src/main.rs"
+
+[dependencies]
+gpui.workspace = true
+
+[target.'cfg(target_os = "macos")'.dependencies]
+gpui = { workspace = true, features = ["runtime_shaders"] }
